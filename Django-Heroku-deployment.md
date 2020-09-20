@@ -117,3 +117,9 @@ exit
 ```
 
 # run heroku app
+
+# to view releases
+```python
+heroku releases
+heroku rollback version_name -- to rollback to specific version
+```
